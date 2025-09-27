@@ -1,0 +1,41 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1758941557
+animated_sprite_2d.gd::GDScript::2969341924271413079::1758458182::0::1::::<>RigidBody2D<><>0<>0<><>::
+export_presets.cfg::TextFile::-1::1758940372::0::1::::<><><>0<>0<><>::
+hud.gd::GDScript::1005647180761046008::1758482753::0::1::::<>CanvasLayer<><>0<>0<><>::
+hud.tscn::PackedScene::4947129736321201862::1758936111::0::1::::<><><>0<>0<><>::uid://ole4kvtbp4r1::::res://hud.gd<>uid://cit6gwe5px1q8::::res://fonts/Xolonium-Regular.ttf
+main.gd::GDScript::2999757432023437591::1758482955::0::1::::<>Node<><>0<>0<><>::
+main.tscn::PackedScene::6469066510429512572::1758938068::0::1::::<><><>0<>0<><>::uid://bi0dtjbbi0wxj::::res://main.gd<>uid://rkdnhqgf2hpj::::res://mob.tscn<>uid://bsupnktf31a2c::::res://mob_2.tscn<>uid://4vwrqjegqwpj::::res://player.tscn<>uid://ccqoreueuxdb7::::res://hud.tscn<>uid://b5o64i7xmmv1v::::res://shield_power_up.tscn<>uid://bggd70vmy3ioq::::res://art/Space.jpg<>uid://c4evmq2sborgf::::res://art/Dino Piranha - Super Mario Galaxy .ogg<>uid://6xcx11k4r62c::::res://art/Game Over sound effect.ogg
+mob.gd::GDScript::7132953241582797509::1758458182::0::1::::<>RigidBody2D<><>0<>0<><>::
+mob.tscn::PackedScene::1214059878346897035::1758458182::0::1::::<><><>0<>0<><>::uid://c8vixyuoi1xgn::::res://mob.gd<>uid://bewqqms1vdkyc::::res://art/1758395817762.png<>uid://cabbqcllrgr48::::res://art/1758395847016.png<>uid://bcvjnbsynohha::::res://art/1758395657683.png<>uid://bfmuq87amidph::::res://art/1758395625050.png
+mob_2.gd::GDScript::7002830148674272676::1758458182::0::1::::<>RigidBody2D<><>0<>0<><>::
+mob_2.tscn::PackedScene::3692041949321542792::1758459597::0::1::::<><><>0<>0<><>::uid://c61hubmwltrvo::::res://mob_2.gd<>uid://7p0r6audlobi::::res://art/1758459228698.png<>uid://cklmbkiiho15c::::res://art/1758459178090.png
+player.gd::GDScript::4921010131592265353::1758464671::0::1::::<>Area2D<><>0<>0<><>::
+player.tscn::PackedScene::2080195385142696447::1758464671::0::1::::<><><>0<>0<><>::uid://ccd1k2qxslohl::::res://player.gd<>uid://dwxs4fls1fla5::::res://art/1758395375777.png<>uid://d07pja71pu08m::::res://art/1758458880026.png<>uid://d2r7kyap1yfno::::res://art/1758458830716.png<>uid://cwppe35w3o1j0::::res://art/1758395429519.png<>uid://cwbi3f4xv1taw::::res://art/escudo.png
+shield_power_up.gd::GDScript::6584815256369835853::1758463782::0::1::::<>Area2D<><>0<>0<><>::
+shield_power_up.tscn::PackedScene::4522921766872001885::1758463782::0::1::::<><><>0<>0<><>::uid://c02y7ew481kxx::::res://shield_power_up.gd<>uid://ddnycvrd81a3r::::res://art/PowerUP.png
+::res://art/::1758940254
+1758395375777.png::CompressedTexture2D::8752042273814819730::1758458182::1758458182::1::::<><><>0<>0<>6a1d11779e25f7bceea77601d9d6a40c<>res://.godot/imported/1758395375777.png-428d9e9962829320f8a7db6123cd2f64.ctex::
+1758395429519.png::CompressedTexture2D::6348881009836441635::1758458182::1758458182::1::::<><><>0<>0<>4080c607a86e3690044bd0fdc467e004<>res://.godot/imported/1758395429519.png-311b2e84086cea97788e3d2b6b93d32b.ctex::
+1758395500563.png::CompressedTexture2D::2065772156433567185::1758458182::1758458182::1::::<><><>0<>0<>a7330854a49bd0c53c75cce44e045c85<>res://.godot/imported/1758395500563.png-74ca3542f56a4e762a9eca6e89376f0d.ctex::
+1758395625050.png::CompressedTexture2D::2763382130210438417::1758458182::1758458182::1::::<><><>0<>0<>9c71ca3b4526551f009e38f10f46358b<>res://.godot/imported/1758395625050.png-5f082d8f67b43d800ab859c1e2e17a33.ctex::
+1758395657683.png::CompressedTexture2D::2570720053498293706::1758458182::1758458182::1::::<><><>0<>0<>a7176e10e560b2fc331adb2b61ea78f8<>res://.godot/imported/1758395657683.png-e957f6fe299066115ca18385967473bc.ctex::
+1758395817762.png::CompressedTexture2D::2713593072717483010::1758458182::1758458182::1::::<><><>0<>0<>95647a7aa77ca31e00e28889445f106a<>res://.godot/imported/1758395817762.png-2683f38b1e2e385d121032e835da2f2a.ctex::
+1758395847016.png::CompressedTexture2D::4774995157397819423::1758458182::1758458182::1::::<><><>0<>0<>d65bad8516fce2ec4b0fcf46f1426489<>res://.godot/imported/1758395847016.png-ba62dd111192ffe269bebedaae2117b6.ctex::
+1758458830716.png::CompressedTexture2D::9091417314110398620::1758459440::1758459441::1::::<><><>0<>0<>02fefbce5108250c67859626806bc822<>res://.godot/imported/1758458830716.png-11fac5f768141aeb773acc73271002d5.ctex::
+1758458880026.png::CompressedTexture2D::8980970107832590114::1758459440::1758459441::1::::<><><>0<>0<>b9a47233d127176b1f356c7bb8b68ea9<>res://.godot/imported/1758458880026.png-6f83e8ebdd502abbedb29b047fb8988d.ctex::
+1758459064163.png::CompressedTexture2D::7867206819283447455::1758459440::1758459441::1::::<><><>0<>0<>aad7242334279d6f791e5c0cb13e2eae<>res://.godot/imported/1758459064163.png-915b3ce030cf3ffb0a741e63293ac462.ctex::
+1758459178090.png::CompressedTexture2D::5498168886733641798::1758459440::1758459441::1::::<><><>0<>0<>07c5947a71cec04b91c2f413c85fe717<>res://.godot/imported/1758459178090.png-8eb7bcc0be77b0f7ada2c1826a06d195.ctex::
+1758459228698.png::CompressedTexture2D::2278558575180498282::1758459440::1758459441::1::::<><><>0<>0<>e0e0a135958e69ce48cf569a8057b4e9<>res://.godot/imported/1758459228698.png-dd5d7b7bcfaf871a5ee0897f04eba885.ctex::
+Dino Piranha - Super Mario Galaxy .ogg::AudioStreamOggVorbis::6817872713183400469::1758465143::1758465143::1::::<><><>0<>0<>eb1a68fea28beaeb92254a0390bf7e72<>res://.godot/imported/Dino Piranha - Super Mario Galaxy .ogg-1390f48ef9a67e2e29e68f0e91882442.oggvorbisstr::
+escudo.png::CompressedTexture2D::6319596351838643618::1758459440::1758459441::1::::<><><>0<>0<>624bb832e718049f930c6457585b1c4c<>res://.godot/imported/escudo.png-78ca55f52f2bd537cde55a31f4e17073.ctex::
+Game Over sound effect.ogg::AudioStreamOggVorbis::2223498754633555756::1758936720::1758936720::1::::<><><>0<>0<>3820ec1a047fbdd13b274cd5be10a40e<>res://.godot/imported/Game Over sound effect.ogg-9630e81803ebd089aa8df0f6d5663be6.oggvorbisstr::
+Game Over Theme Undertale.ogg::AudioStreamOggVorbis::8366523456110171087::1758936326::1758936326::1::::<><><>0<>0<>82db8040876cf47d8e85f406ee6bd831<>res://.godot/imported/Game Over Theme Undertale.ogg-a7121eb88749e3ab28c327cb51bc4bdf.oggvorbisstr::
+Logo.png::CompressedTexture2D::2893622963725919816::1758940209::1758940254::1::::<><><>0<>0<>dab949d4fb443a5f8a56dea9e8f7e321<>res://.godot/imported/Logo.png-fa1cb8d312a864049b7c4213ae3acad5.ctex::
+PowerUP.png::CompressedTexture2D::7398127401643838665::1758460296::1758460296::1::::<><><>0<>0<>ea17811491c6bf477e5db61400949888<>res://.godot/imported/PowerUP.png-b95e31e285d110a53c5fcd8d5ffcf094.ctex::
+Space.jpg::CompressedTexture2D::2820180654531963820::1758458182::1758458182::1::::<><><>0<>0<>442033ec16892421fb0cdaef1c6a3c44<>res://.godot/imported/Space.jpg-feba1917098936f56d8662a36a58bdb1.ctex::
+::res://build/::1758940372
+::res://fonts/::1758458182
+FONTLOG.txt::TextFile::-1::1758458182::0::1::::<><><>0<>0<><>::
+LICENSE.txt::TextFile::-1::1758458182::0::1::::<><><>0<>0<><>::
+Xolonium-Regular.ttf::FontFile/FontFile::5375469398433749905::1758458182::1758458182::1::::<><><>0<>0<>131eef7b9800b8eba2747562dbc733bb<>res://.godot/imported/Xolonium-Regular.ttf-bc2981e3069cff4c34dd7c8e2bb73fba.fontdata::

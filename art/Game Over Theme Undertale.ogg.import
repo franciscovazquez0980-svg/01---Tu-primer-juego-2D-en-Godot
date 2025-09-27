@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://drg2oikylpjpf"
+path="res://.godot/imported/Game Over Theme Undertale.ogg-a7121eb88749e3ab28c327cb51bc4bdf.oggvorbisstr"
+
+[deps]
+
+source_file="res://art/Game Over Theme Undertale.ogg"
+dest_files=["res://.godot/imported/Game Over Theme Undertale.ogg-a7121eb88749e3ab28c327cb51bc4bdf.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
